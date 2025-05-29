@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+  text-decoration: none !important;
+}
+:root {
+  --fs-xxs: 14px;
+  --fs-xs: 15px;
+  --fs-sm: 16px;
+  --fs-md: 17px;
+  --fs-2md: 20px;
+  --fs-lg: 21px;
+  --fs-xl: 24px;
+  --fs-2xl: 36px;
+  --fs-3xl: 40px;
+  --fs-4xl: 52px;
+}
+.bg_color_blue {
+  background-color: #050540;
+}
+.logo_png {
+  max-width: 239px;
+  max-height: 40px;
+}
+.fc_light {
+  color: #a4a4b9;
+}
+.gap_4 {
+  gap: 120px;
+}
+.nav_size {
+  width: 1437px;
+  height: 83px;
+}
+.gap_2 {
+  gap: 15px;
+}
+.nav_size2 {
+  height: 50px;
+  width: 976px;
+}
+.png_social {
+  height: 25px;
+}
+.custom-btn {
+  position: relative;
+  background: linear-gradient(to right, #007bff, #00c3ff);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  overflow: hidden;
+  z-index: 1;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.custom-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 12.5%; /* Center partial outline */
+  width: 75%; /* Initial outline width */
+  height: 100%;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 5px;
+  z-index: -1;
+  transition: all 0.4s ease-in-out;
+}
+
+.custom-btn:hover::before {
+  width: 100%; /* Full outline on hover */
+  left: 0;
+}
